@@ -1,362 +1,324 @@
-export interface PortfolioConfig {
-  // Personal Information
-  personal: {
-    name: string;
-    title: string;
-    subtitle: string;
-    greeting: string;
-    profilePhoto: string;
-    cvUrl?: string;
-  };
-
-  // Contact Information
-  contact: {
-    email: string;
-    phone: string;
-    location: string;
-    social: {
-      github: string;
-      linkedin: string;
-      twitter?: string;
-      instagram?: string;
-    };
-  };
-
-  // About Section
-  about: {
-    description: string;
-    experience: string;
-    highlights: Array<{
-      icon: string;
-      title: string;
-      description: string;
-    }>;
-  };
-
-  // Projects
-  projects: Array<{
-    title: string;
-    description: string;
-    image: string;
-    technologies: string[];
-    github: string;
-    demo: string;
-  }>;
-
-  // Skills
-  skills: {
-    categories: Array<{
-      title: string;
-      skills: Array<{
-        name: string;
-        level: number;
-      }>;
-    }>;
-    technologies: string[];
-  };
-
-  // Footer
-  footer: {
-    copyright: string;
-    builtWith: string;
-  };
-
-  // Meta Information
-  meta: {
-    title: string;
-    description: string;
-    keywords: string[];
-  };
-}
+import { PortfolioConfig } from "./portfolio.example";
 
 // Language-specific content
 const content = {
   en: {
     personal: {
-      name: "Joane Smith",
-      title: "Software Engineer",
-      subtitle: "Building elegant solutions with modern technologies",
+      name: "Silvano Puccini",
+      title: "Full Stack Developer in Training",
+      subtitle: "Transforming business experience into digital solutions",
       greeting: "Hello, I'm",
-      profilePhoto: "/profile-photo.png",
-      cvUrl: "/path-to-cv.pdf"
+      profilePhoto: "/perfil4x4diseño.png",
+      cvUrl: "/cv-silvano-puccini.pdf",
     },
     about: {
-      description: "I'm a passionate software engineer with over 5 years of experience building web applications and digital solutions. I specialize in React, TypeScript, and modern web technologies, with a focus on creating user-friendly, scalable, and maintainable applications.",
-      experience: "My journey in software development started with a curiosity about how things work behind the scenes. Today, I help businesses transform their ideas into digital reality, working with cross-functional teams to deliver high-quality software solutions.",
+      description:
+        "Developer in training with over ten years of experience in commercial management, sales, and customer service. Currently studying University Technician in Computer Application Development (TUDAI) and Master's in Full Stack Web Development (Conquer Blocks). I combine technical knowledge in Full Stack development with experience in commercial leadership, remote team management, and process optimization.",
+      experience:
+        "I apply SOLID principles, agile methodologies, and development best practices to deliver user-centered digital solutions with real business impact. My background in sales and team coordination gives me a unique perspective to create applications that solve real business problems.",
       highlights: [
         {
-          icon: "Code2",
-          title: "5+ Years",
-          description: "Professional Experience"
+          icon: "Briefcase",
+          title: "10+ Years",
+          description: "Business Experience",
         },
         {
-          icon: "Users",
-          title: "20+ Projects",
-          description: "Successfully Delivered"
+          icon: "GraduationCap",
+          title: "In Training",
+          description: "Full Stack Developer",
         },
         {
           icon: "Lightbulb",
           title: "Modern Tech",
-          description: "Latest Technologies"
+          description: "Latest Technologies",
         },
         {
-          icon: "Award",
-          title: "Quality Focus",
-          description: "Best Practices"
-        }
-      ]
+          icon: "Target",
+          title: "Business Focus",
+          description: "Real Impact Solutions",
+        },
+      ],
     },
     projects: [
       {
-        title: "E-Commerce Platform",
-        description: "A full-featured e-commerce platform built with React, TypeScript, and Stripe integration. Features include product catalog, shopping cart, payment processing, and admin dashboard.",
-        image: "/project-ecommerce.jpg",
-        technologies: ["React", "TypeScript", "Node.js", "Stripe", "MongoDB"],
-        github: "https://github.com/joanesmith/ecommerce",
-        demo: "https://ecommerce-demo.vercel.app"
+        title: "FacturIA 2.0",
+        description:
+          "Invoice management system with automated billing, client tracking, and financial reports. Built with modern web technologies focusing on user experience and business efficiency.",
+        image: "/projects/facturia.png",
+        technologies: ["Python", "Gemini Vision API", "Gmail API", "SQLite", "Streamlit", "Plotly"],
+        github: "https://github.com/SilvanoPuccini/FacturIA-2.0",
+        demo: "#",
       },
       {
-        title: "Project Management Dashboard",
-        description: "A comprehensive project management tool with task tracking, team collaboration, and real-time updates. Built with modern React patterns and state management.",
-        image: "/project-dashboard.jpg",
-        technologies: ["React", "Redux", "Chart.js", "Socket.io", "Express"],
-        github: "https://github.com/joanesmith/pm-dashboard",
-        demo: "https://pm-dashboard.vercel.app"
+        title: "More Projects Coming Soon",
+        description:
+          "Currently working on new Full Stack projects as part of my training. This portfolio will be updated with professional applications that showcase modern development practices and real business solutions.",
+        image: "/projects/placeholder.webp",
+        technologies: ["React", "Python", "Django", "JavaScript", "SQL"],
+        github: "https://github.com/SilvanoPuccini",
+        demo: "#",
       },
-      {
-        title: "Mobile Banking App",
-        description: "A secure mobile banking application with biometric authentication, transaction history, and financial insights. Optimized for performance and security.",
-        image: "/project-mobile.jpg",
-        technologies: ["React Native", "TypeScript", "Firebase", "Biometrics", "Chart.js"],
-        github: "https://github.com/joanesmith/mobile-banking",
-        demo: "https://banking-app-demo.vercel.app"
-      }
     ],
     skills: {
       categories: [
         {
           title: "Frontend",
           skills: [
-            { name: "React", level: 95 },
-            { name: "TypeScript", level: 90 },
-            { name: "Next.js", level: 85 },
-            { name: "Tailwind CSS", level: 88 },
-            { name: "Vue.js", level: 75 }
-          ]
+            { name: "HTML/CSS", level: 85 },
+            { name: "JavaScript", level: 85 },
+            { name: "React", level: 70 },
+            { name: "TypeScript", level: 65 },
+            { name: "WordPress", level: 95 },
+          ],
         },
         {
           title: "Backend",
           skills: [
-            { name: "Node.js", level: 88 },
-            { name: "Python", level: 82 },
-            { name: "PostgreSQL", level: 85 },
-            { name: "MongoDB", level: 80 },
-            { name: "GraphQL", level: 78 }
-          ]
+            { name: "Python", level: 85 },
+            { name: "Django", level: 75 },
+            { name: "Node.js", level: 80 },
+            { name: "SQL", level: 85 },
+            { name: "Java", level: 70 },
+            { name: "Streamlit", level: 70 },
+          ],
         },
         {
-          title: "Tools & Others",
+          title: "Tools & Methodologies",
           skills: [
-            { name: "AWS", level: 85 },
-            { name: "Docker", level: 82 },
-            { name: "Git", level: 92 },
-            { name: "Jest", level: 88 },
-            { name: "Figma", level: 75 }
-          ]
-        }
+            { name: "Git/GitHub", level: 80 },
+            { name: "VSCode", level: 90 },
+            { name: "Linux/WSL", level: 85 },
+            { name: "Scrum/Kanban", level: 75 },
+            { name: "SOLID Principles", level: 75 },
+          ],
+        },
       ],
       technologies: [
-        "React", "TypeScript", "Node.js", "AWS", "Docker", "PostgreSQL", 
-        "MongoDB", "GraphQL", "Jest", "Tailwind CSS", "Next.js", "Vue.js"
-      ]
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Python",
+        "Django",
+        "Node.js",
+        "SQL",
+        "Git",
+        "Linux",
+        "Scrum",
+        "WordPress",
+      ],
     },
     meta: {
-      title: "Joane Smith - Software Engineer",
-      description: "Personal portfolio of Joane Smith, a software engineer specializing in React, TypeScript, and modern web technologies.",
-      keywords: ["software engineer", "react", "typescript", "web development", "portfolio"]
-    }
+      title: "Silvano Puccini - Full Stack Developer in Training",
+      description:
+        "Portfolio of Silvano Puccini, Full Stack Developer in training with 10+ years of business experience. Combining commercial leadership with modern web development: React, Python, Django, TypeScript.",
+      keywords: [
+        "full stack developer",
+        "web development",
+        "portfolio",
+        "react",
+        "python",
+        "django",
+        "typescript",
+        "career transition",
+      ],
+    },
   },
   es: {
     personal: {
-      name: "Joane Smith",
-      title: "Ingeniera de Software",
-      subtitle: "Construyendo soluciones elegantes con tecnologías modernas",
+      name: "Silvano Puccini",
+      title: "Desarrollador Full Stack en Formación",
+      subtitle: "Transformando experiencia comercial en soluciones digitales",
       greeting: "Hola, soy",
-      profilePhoto: "/profile-photo.png",
-      cvUrl: "/path-to-cv.pdf"
+      profilePhoto: "/perfil4x4diseño.png",
+      cvUrl: "/cv-silvano-puccini.pdf",
     },
     about: {
-      description: "Soy una ingeniera de software apasionada con más de 5 años de experiencia construyendo aplicaciones web y soluciones digitales. Me especializo en React, TypeScript y tecnologías web modernas, con un enfoque en crear aplicaciones amigables, escalables y mantenibles.",
-      experience: "Mi viaje en el desarrollo de software comenzó con la curiosidad sobre cómo funcionan las cosas detrás de escena. Hoy, ayudo a las empresas a transformar sus ideas en realidad digital, trabajando con equipos multifuncionales para entregar soluciones de software de alta calidad.",
+      description:
+        "Desarrollador en formación con más de diez años de experiencia en gestión comercial, ventas y atención al cliente. Cursando la Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI) y el Máster en Desarrollo Web Full Stack (Conquer Blocks). Combino conocimientos técnicos en desarrollo Full Stack con experiencia en liderazgo comercial, gestión de equipos remotos y optimización de procesos.",
+      experience:
+        "Aplico principios SOLID, metodologías ágiles y buenas prácticas de desarrollo para entregar soluciones digitales centradas en el usuario y con impacto en negocio. Mi experiencia en ventas y coordinación de equipos me da una perspectiva única para crear aplicaciones que resuelven problemas reales de negocio.",
       highlights: [
         {
-          icon: "Code2",
-          title: "5+ Años",
-          description: "Experiencia Profesional"
+          icon: "Briefcase",
+          title: "10+ Años",
+          description: "Experiencia Comercial",
         },
         {
-          icon: "Users",
-          title: "20+ Proyectos",
-          description: "Entregados Exitosamente"
+          icon: "GraduationCap",
+          title: "En Formación",
+          description: "Desarrollador Full Stack",
         },
         {
           icon: "Lightbulb",
           title: "Tecnología Moderna",
-          description: "Últimas Tecnologías"
+          description: "Últimas Tecnologías",
         },
         {
-          icon: "Award",
-          title: "Enfoque en Calidad",
-          description: "Mejores Prácticas"
-        }
-      ]
+          icon: "Target",
+          title: "Enfoque en Negocio",
+          description: "Soluciones con Impacto",
+        },
+      ],
     },
     projects: [
       {
-        title: "Plataforma de E-Commerce",
-        description: "Una plataforma de e-commerce completa construida con React, TypeScript e integración de Stripe. Incluye catálogo de productos, carrito de compras, procesamiento de pagos y panel de administración.",
-        image: "/project-ecommerce.jpg",
-        technologies: ["React", "TypeScript", "Node.js", "Stripe", "MongoDB"],
-        github: "https://github.com/joanesmith/ecommerce",
-        demo: "https://ecommerce-demo.vercel.app"
+        title: "FacturIA 2.0",
+        description:
+          "Sistema de gestión de facturas con facturación automatizada, seguimiento de clientes e informes financieros. Construido con tecnologías web modernas enfocado en la experiencia de usuario y eficiencia del negocio.",
+        image: "/projects/facturia.png",
+        technologies: ["Python", "Gemini Vision API", "Gmail API", "SQLite", "Streamlit", "Plotly"],
+        github: "https://github.com/SilvanoPuccini/FacturIA-2.0",
+        demo: "#",
       },
       {
-        title: "Dashboard de Gestión de Proyectos",
-        description: "Una herramienta completa de gestión de proyectos con seguimiento de tareas, colaboración en equipo y actualizaciones en tiempo real. Construida con patrones modernos de React y gestión de estado.",
-        image: "/project-dashboard.jpg",
-        technologies: ["React", "Redux", "Chart.js", "Socket.io", "Express"],
-        github: "https://github.com/joanesmith/pm-dashboard",
-        demo: "https://pm-dashboard.vercel.app"
+        title: "Más Proyectos Próximamente",
+        description:
+          "Actualmente trabajando en nuevos proyectos Full Stack como parte de mi formación. Este portfolio será actualizado con aplicaciones profesionales que demuestren prácticas de desarrollo modernas y soluciones de negocio reales.",
+        image: "/projects/placeholder.webp",
+        technologies: ["React", "Python", "Django", "JavaScript", "SQL"],
+        github: "https://github.com/SilvanoPuccini",
+        demo: "#",
       },
-      {
-        title: "Aplicación de Banca Móvil",
-        description: "Una aplicación de banca móvil segura con autenticación biométrica, historial de transacciones e insights financieros. Optimizada para rendimiento y seguridad.",
-        image: "/project-mobile.jpg",
-        technologies: ["React Native", "TypeScript", "Firebase", "Biometrics", "Chart.js"],
-        github: "https://github.com/joanesmith/mobile-banking",
-        demo: "https://banking-app-demo.vercel.app"
-      }
     ],
     skills: {
       categories: [
         {
           title: "Frontend",
           skills: [
-            { name: "React", level: 95 },
-            { name: "TypeScript", level: 90 },
-            { name: "Next.js", level: 85 },
-            { name: "Tailwind CSS", level: 88 },
-            { name: "Vue.js", level: 75 }
-          ]
+            { name: "HTML/CSS", level: 85 },
+            { name: "JavaScript", level: 85 },
+            { name: "React", level: 70 },
+            { name: "TypeScript", level: 65 },
+            { name: "WordPress", level: 95 },
+          ],
         },
         {
           title: "Backend",
           skills: [
-            { name: "Node.js", level: 88 },
-            { name: "Python", level: 82 },
-            { name: "PostgreSQL", level: 85 },
-            { name: "MongoDB", level: 80 },
-            { name: "GraphQL", level: 78 }
-          ]
+            { name: "Python", level: 85 },
+            { name: "Django", level: 75 },
+            { name: "Node.js", level: 80 },
+            { name: "SQL", level: 85 },
+            { name: "Java", level: 70 },
+            { name: "Streamlit", level: 70 },
+          ],
         },
         {
-          title: "Herramientas y Otros",
+          title: "Herramientas y Metodologías",
           skills: [
-            { name: "AWS", level: 85 },
-            { name: "Docker", level: 82 },
-            { name: "Git", level: 92 },
-            { name: "Jest", level: 88 },
-            { name: "Figma", level: 75 }
-          ]
-        }
+            { name: "Git/GitHub", level: 80 },
+            { name: "VSCode", level: 90 },
+            { name: "Linux/WSL", level: 85 },
+            { name: "Scrum/Kanban", level: 75 },
+            { name: "Principios SOLID", level: 75 },
+          ],
+        },
       ],
       technologies: [
-        "React", "TypeScript", "Node.js", "AWS", "Docker", "PostgreSQL", 
-        "MongoDB", "GraphQL", "Jest", "Tailwind CSS", "Next.js", "Vue.js"
-      ]
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Python",
+        "Django",
+        "Node.js",
+        "SQL",
+        "Git",
+        "Linux",
+        "Scrum",
+        "WordPress",
+      ],
     },
     meta: {
-      title: "Joane Smith - Ingeniera de Software",
-      description: "Portfolio personal de Joane Smith, una ingeniera de software especializada en React, TypeScript y tecnologías web modernas.",
-      keywords: ["ingeniera de software", "react", "typescript", "desarrollo web", "portfolio"]
-    }
-  }
+      title: "Silvano Puccini - Desarrollador Full Stack en Formación",
+      description:
+        "Portfolio de Silvano Puccini, Desarrollador Full Stack en formación con más de 10 años de experiencia comercial. Combinando liderazgo empresarial con desarrollo web moderno: React, Python, Django, TypeScript.",
+      keywords: [
+        "desarrollador full stack",
+        "desarrollo web",
+        "portfolio",
+        "react",
+        "python",
+        "django",
+        "typescript",
+        "transición de carrera",
+      ],
+    },
+  },
 };
 
+// Main portfolio configuration (language-independent data)
 export const portfolioConfig: PortfolioConfig = {
   personal: {
-    name: "Joane Smith",
-    title: "Software Engineer",
-    subtitle: "Building elegant solutions with modern technologies",
+    name: "Silvano Puccini",
+    title: "Full Stack Developer in Training",
+    subtitle: "Transforming business experience into digital solutions",
     greeting: "Hello, I'm",
-    profilePhoto: "/profile-photo.png",
-    cvUrl: "/path-to-cv.pdf"
+    profilePhoto: "/perfil4x4.jpg",
+    cvUrl: "/cv-silvano-puccini.pdf",
   },
 
   contact: {
-    email: "joane.smith@example.com",
-    phone: "+1 (555) 123-4567",
-    location: "San Francisco, CA",
+    email: "silvano.jm.puccini@gmail.com",
+    phone: "+54 249 4309584",
+    location: "Pucón, Chile",
     social: {
-      github: "https://github.com/joanesmith",
-      linkedin: "https://linkedin.com/in/joanesmith",
-      twitter: "https://twitter.com/joanesmith",
-      instagram: "https://instagram.com/joanesmith"
-    }
+      github: "https://github.com/SilvanoPuccini",
+      linkedin: "https://linkedin.com/in/Silvano-Puccini",
+    },
   },
 
   about: {
-    description: "I'm a passionate software engineer with over 5 years of experience building web applications and digital solutions. I specialize in React, TypeScript, and modern web technologies, with a focus on creating user-friendly, scalable, and maintainable applications.",
-    experience: "My journey in software development started with a curiosity about how things work behind the scenes. Today, I help businesses transform their ideas into digital reality, working with cross-functional teams to deliver high-quality software solutions.",
+    description:
+      "Developer in training with over ten years of experience in commercial management, sales, and customer service. Currently studying University Technician in Computer Application Development (TUDAI) and Master's in Full Stack Web Development (Conquer Blocks). I combine technical knowledge in Full Stack development with experience in commercial leadership, remote team management, and process optimization.",
+    experience:
+      "I apply SOLID principles, agile methodologies, and development best practices to deliver user-centered digital solutions with real business impact. My background in sales and team coordination gives me a unique perspective to create applications that solve real business problems.",
     highlights: [
       {
-        icon: "Code2",
-        title: "5+ Years",
-        description: "Professional Experience"
+        icon: "Briefcase",
+        title: "10+ Years",
+        description: "Business Experience",
       },
       {
-        icon: "Users",
-        title: "20+ Projects",
-        description: "Successfully Delivered"
+        icon: "GraduationCap",
+        title: "In Training",
+        description: "Full Stack Developer",
       },
       {
         icon: "Lightbulb",
         title: "Modern Tech",
-        description: "Latest Technologies"
+        description: "Latest Technologies",
       },
       {
-        icon: "Award",
-        title: "Quality Focus",
-        description: "Best Practices"
-      }
-    ]
+        icon: "Target",
+        title: "Business Focus",
+        description: "Real Impact Solutions",
+      },
+    ],
   },
 
   projects: [
     {
-      title: "E-Commerce Platform",
-      description: "A full-featured e-commerce platform built with React, TypeScript, and Stripe integration. Features include product catalog, shopping cart, payment processing, and admin dashboard.",
-      image: "/project-ecommerce.jpg",
-      technologies: ["React", "TypeScript", "Node.js", "Stripe", "MongoDB"],
-      github: "https://github.com/joanesmith/ecommerce",
-      demo: "https://ecommerce-demo.vercel.app"
+      title: "FacturIA 2.0",
+      description:
+        "Invoice management system with automated billing, client tracking, and financial reports. Built with modern web technologies focusing on user experience and business efficiency.",
+      image: "/projects/facturia.png",
+      technologies: ["Python", "Gemini Vision API", "Gmail API", "SQLite", "Streamlit", "Plotly"],
+      github: "https://github.com/SilvanoPuccini/FacturIA-2.0",
+      demo: "#",
     },
     {
-      title: "Project Management Dashboard",
-      description: "A comprehensive project management tool with task tracking, team collaboration, and real-time updates. Built with modern React patterns and state management.",
-      image: "/project-dashboard.jpg",
-      technologies: ["React", "Redux", "Chart.js", "Socket.io", "Express"],
-      github: "https://github.com/joanesmith/pm-dashboard",
-      demo: "https://pm-dashboard.vercel.app"
+      title: "More Projects Coming Soon",
+      description:
+        "Currently working on new Full Stack projects as part of my training. This portfolio will be updated with professional applications that showcase modern development practices and real business solutions.",
+      image: "/projects/placeholder.webp",
+      technologies: ["React", "Python", "Django", "JavaScript", "SQL"],
+      github: "https://github.com/SilvanoPuccini",
+      demo: "#",
     },
-    {
-      title: "Mobile Banking App",
-      description: "A secure mobile banking application with biometric authentication, transaction history, and financial insights. Optimized for performance and security.",
-      image: "/project-mobile.jpg",
-      technologies: ["React Native", "TypeScript", "Firebase", "Biometrics", "Chart.js"],
-      github: "https://github.com/joanesmith/mobile-banking",
-      demo: "https://banking-app-demo.vercel.app"
-    }
   ],
 
   skills: {
@@ -364,51 +326,73 @@ export const portfolioConfig: PortfolioConfig = {
       {
         title: "Frontend",
         skills: [
-          { name: "React", level: 95 },
-          { name: "TypeScript", level: 90 },
-          { name: "Next.js", level: 85 },
-          { name: "Tailwind CSS", level: 88 },
-          { name: "Vue.js", level: 75 }
-        ]
+          { name: "HTML/CSS", level: 85 },
+          { name: "JavaScript", level: 85 },
+          { name: "React", level: 70 },
+          { name: "TypeScript", level: 65 },
+          { name: "WordPress", level: 95 },
+        ],
       },
       {
         title: "Backend",
         skills: [
-          { name: "Node.js", level: 88 },
-          { name: "Python", level: 82 },
-          { name: "PostgreSQL", level: 85 },
-          { name: "MongoDB", level: 80 },
-          { name: "GraphQL", level: 78 }
-        ]
+          { name: "Python", level: 85 },
+          { name: "Django", level: 75 },
+          { name: "Node.js", level: 80 },
+          { name: "SQL", level: 85 },
+          { name: "Java", level: 70 },
+          { name: "Streamlit", level: 70 },
+        ],
       },
       {
-        title: "Tools & Others",
+        title: "Tools & Methodologies",
         skills: [
-          { name: "AWS", level: 85 },
-          { name: "Docker", level: 82 },
-          { name: "Git", level: 92 },
-          { name: "Jest", level: 88 },
-          { name: "Figma", level: 75 }
-        ]
-      }
+          { name: "Git/GitHub", level: 80 },
+          { name: "VSCode", level: 90 },
+          { name: "Linux/WSL", level: 85 },
+          { name: "Scrum/Kanban", level: 75 },
+          { name: "SOLID Principles", level: 75 },
+        ],
+      },
     ],
     technologies: [
-      "React", "TypeScript", "Node.js", "AWS", "Docker", "PostgreSQL", 
-      "MongoDB", "GraphQL", "Jest", "Tailwind CSS", "Next.js", "Vue.js"
-    ]
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Python",
+      "Django",
+      "Node.js",
+      "SQL",
+      "Git",
+      "Linux",
+      "Scrum",
+      "WordPress",
+    ],
   },
 
   footer: {
     copyright: "All rights reserved.",
-    builtWith: "Built with ❤️ using React & TypeScript"
+    builtWith: "Built with using React & TypeScript",
   },
 
   meta: {
-    title: "Joane Smith - Software Engineer",
-    description: "Personal portfolio of Joane Smith, a software engineer specializing in React, TypeScript, and modern web technologies.",
-    keywords: ["software engineer", "react", "typescript", "web development", "portfolio"]
-  }
+    title: "Silvano Puccini - Full Stack Developer in Training",
+    description:
+      "Portfolio of Silvano Puccini, Full Stack Developer in training with 10+ years of business experience. Combining commercial leadership with modern web development: React, Python, Django, TypeScript.",
+    keywords: [
+      "full stack developer",
+      "web development",
+      "portfolio",
+      "react",
+      "python",
+      "django",
+      "typescript",
+      "career transition",
+    ],
+  },
 };
 
 // Export the content for use in components
-export { content }; 
+export { content };
